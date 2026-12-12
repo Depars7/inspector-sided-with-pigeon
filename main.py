@@ -1,4 +1,11 @@
-"""Write the one-line excuse to /output/entry.txt."""
+"""A late excuse involving a pigeon with a train ticket.
+
+The narrator was on time until a pigeon treated the ticket as a
+personal challenge, and the inspector, instead of helping, sided
+with the pigeon. That deadpan betrayal is the retellable turn.
+This program writes the single line exactly to /output/entry.txt,
+the same every run, with no network or randomness involved.
+"""
 
 import os
 
